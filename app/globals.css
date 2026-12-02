@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Jost:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0E0B09;
+  --ink-soft: #1A1411;
+  --cream: #E9E0D2;
+  --cream-dark: #DDD2C0;
+  --gold: #C9965B;
+  --text-light: #F3EBDD;
+  --text-muted-dark: #8C8272;
+  --text-muted-light: #6F6657;
+}
+
+@layer base {
+  * {
+    border-color: rgba(140, 130, 114, 0.2);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--ink);
+    color: var(--text-light);
+  }
+
+  body {
+    background-color: var(--ink);
+    color: var(--text-light);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--gold);
+    color: var(--ink);
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0E0B09;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a221d;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C9965B;
+  }
+}
+
+@layer components {
+  /* Luxury Eyebrow */
+  .eyebrow-luxury {
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* Luxury Button Outline Light */
+  .btn-outline-light {
+    border: 1px solid rgba(243, 235, 221, 0.4);
+    background-color: transparent;
+    color: #F3EBDD;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 12px 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-outline-light:hover {
+    background-color: #E9E0D2;
+    color: #0E0B09;
+    border-color: #E9E0D2;
+  }
+
+  /* Luxury Button Outline Dark */
+  .btn-outline-dark {
+    border: 1px solid rgba(14, 11, 9, 0.4);
+    background-color: transparent;
+    color: #0E0B09;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 12px 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-outline-dark:hover {
+    background-color: #0E0B09;
+    color: #F3EBDD;
+    border-color: #0E0B09;
+  }
+
+  /* Luxury Add to Cart button (Black rectangle) */
+  .btn-cart-black {
+    background-color: #0E0B09;
+    color: #F3EBDD;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 10px 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  .btn-cart-black:hover {
+    background-color: #261f1a;
+  }
+
+  /* Section containers */
+  .container-luxury {
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  @media (min-width: 768px) {
+    .container-luxury {
+      padding-left: 48px;
+      padding-right: 48px;
+    }
+  }
+  @media (min-width: 1280px) {
+    .container-luxury {
+      padding-left: 64px;
+      padding-right: 64px;
+    }
+  }
+}
