@@ -26,13 +26,13 @@ const jost = Jost({
 });
 
 export const metadata: Metadata = {
-  title: "NOIRÉ — Haute Parfumerie | Scents That Stay",
+  title: "bukit.leen",
   description:
-    "Explore NOIRÉ Haute Parfumerie. Scents crafted for quieter moments and bolder versions of you. High-end niche fragrances, pure extractions, and quiet luxury.",
-  keywords: ["luxury perfume", "niche fragrance", "NOIRÉ", "eau de parfum", "haute parfumerie"],
+    "Explore bukit.leen wax-based solid perfumes. Thoughtfully crafted solid fragrances that bring together simplicity, elegance, and personal scent.",
+  keywords: ["solid perfume", "wax based perfume", "bukit.leen", "albani", "luxury fragrance"],
   openGraph: {
-    title: "NOIRÉ — Scents That Stay",
-    description: "Crafted for quieter moments and bolder versions of you.",
+    title: "bukit.leen",
+    description: "Thoughtfully crafted wax-based solid perfumes.",
     type: "website",
   },
 };
